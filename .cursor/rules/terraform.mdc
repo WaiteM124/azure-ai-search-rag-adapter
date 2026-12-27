@@ -1,0 +1,19 @@
+---
+description: Terraform and infrastructure standards
+globs: **/*.tf,**/*.tfvars,**/*.tfvars.example,**/*.hcl
+alwaysApply: false
+---
+
+# Terraform standards
+
+Canonical detail: `AGENTS.md`.
+
+- Azure AI Search lives under `infra/terraform/modules/ai_search/` with a Free F0 example in `infra/terraform/examples/free_f0/`.
+- Default `enable_ai_search = false` and `sku = "free"` so idle cost stays £0 until someone opts in.
+- Default region is `uksouth`. Do not set `replica_count`, `partition_count`, or `semantic_search_sku` on the Free SKU.
+- All infrastructure is code. No console-driven resource changes.
+- Never commit secret values or real cloud account IDs. Prefer placeholders such as `<SUBSCRIPTION_ID>` in examples.
+- Keep state and `.tfvars` with real values out of git (see `.gitignore`).
+- Quote costs in pounds sterling (£) with a list-price caveat. Semantic ranker requires Basic or higher and stays disabled on Free F0.
+- Before finishing: `terraform fmt -check -recursive`, `terraform init -backend=false`, and `terraform validate`. CI runs those when `infra/**` changes.
+- Keep infrastructure PRs intentional and small.
