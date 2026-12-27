@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars (gitignored) before a real apply.
+# enable_ai_search stays false until you opt in. Free F0 is £0/month.
+enable_ai_search      = false
+resource_group_name   = "rg-azure-ai-search-rag-adapter"
+search_service_name   = "srch-rag-adapter-f0"
+location              = "uksouth"
+create_resource_group = false

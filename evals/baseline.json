@@ -1,0 +1,20 @@
+{
+  "metrics": {
+    "n_queries": 16.0,
+    "n_docs": 20.0,
+    "qdrant.bm25.recall_at_5": 0.9688,
+    "qdrant.bm25.mrr_at_10": 1.0,
+    "qdrant.vector.recall_at_5": 0.9375,
+    "qdrant.vector.mrr_at_10": 0.9375,
+    "qdrant.hybrid.recall_at_5": 0.9688,
+    "qdrant.hybrid.mrr_at_10": 1.0,
+    "qdrant.tenant_leaks": 0.0,
+    "azure_ai_search.bm25.recall_at_5": 0.9688,
+    "azure_ai_search.bm25.mrr_at_10": 1.0,
+    "azure_ai_search.vector.recall_at_5": 0.9375,
+    "azure_ai_search.vector.mrr_at_10": 0.9375,
+    "azure_ai_search.hybrid.recall_at_5": 0.9688,
+    "azure_ai_search.hybrid.mrr_at_10": 1.0,
+    "azure_ai_search.tenant_leaks": 0.0
+  }
+}

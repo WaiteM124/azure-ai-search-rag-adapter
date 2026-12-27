@@ -1,0 +1,22 @@
+[
+  {"id": "c01", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "rag-handbook", "content": "Hybrid retrieval combines BM25 lexical search with vector similarity and fuses ranked lists using reciprocal rank fusion."},
+  {"id": "c02", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "rag-handbook", "content": "BM25 scores documents by term frequency and inverse document frequency for keyword search."},
+  {"id": "c03", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "rag-handbook", "content": "HNSW vector indexes support approximate nearest neighbour search over embedding vectors."},
+  {"id": "c04", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "security", "content": "Every retrieval query must include a tenant identifier so one tenant cannot read another tenant documents."},
+  {"id": "c05", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "security", "content": "OData filters must quote and escape tenant values to prevent filter injection attacks."},
+  {"id": "c06", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "ops", "content": "Managed identity with Microsoft Entra ID is the production authentication path for Azure AI Search."},
+  {"id": "c07", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "ops", "content": "API keys are a local development fallback and must never be committed to source control."},
+  {"id": "c08", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "cost", "content": "Azure AI Search Free F0 costs zero pounds per month and is limited to fifty megabytes and three indexes."},
+  {"id": "c09", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "cost", "content": "Semantic ranker requires the Basic tier or higher and stays disabled on the Free F0 service."},
+  {"id": "c10", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "rag-handbook", "content": "Chunking splits long source documents into passages before embedding and indexing."},
+  {"id": "c11", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "rag-handbook", "content": "Recall at k measures whether relevant chunks appear in the first k retrieved results."},
+  {"id": "c12", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "rag-handbook", "content": "Mean reciprocal rank rewards systems that place the first relevant hit near the top of the list."},
+  {"id": "c13", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "qdrant", "content": "Qdrant stores vectors with a JSON payload that can filter points by tenant identifier."},
+  {"id": "c14", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "azure", "content": "Azure AI Search exposes HTTPS REST APIs for index schema upload and hybrid document search."},
+  {"id": "c15", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "azure", "content": "A vector search profile on Azure AI Search names the HNSW algorithm used by the embedding field."},
+  {"id": "c16", "tenant_id": "tenant-beta", "collection": "kb", "source_id": "secret-beta", "content": "Tenant beta payroll ledger entries must never appear in tenant alpha retrieval results."},
+  {"id": "c17", "tenant_id": "tenant-beta", "collection": "kb", "source_id": "secret-beta", "content": "Beta only incident notes describe a private outage timeline for tenant beta operators."},
+  {"id": "c18", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "eval", "content": "Offline eval gates fail closed when recall or mean reciprocal rank regress against the committed baseline."},
+  {"id": "c19", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "eval", "content": "Synthetic golden queries keep the retrieval benchmark deterministic without external network calls."},
+  {"id": "c20", "tenant_id": "tenant-alpha", "collection": "kb", "source_id": "network", "content": "Remote search endpoints must use HTTPS while localhost HTTP is allowed only for emulators and tests."}
+]

@@ -1,0 +1,16 @@
+{"id": "q01", "tenant_id": "tenant-alpha", "text": "reciprocal rank fusion hybrid retrieval", "relevant_ids": ["c01"], "tags": ["hybrid", "rrf"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q02", "tenant_id": "tenant-alpha", "text": "BM25 term frequency keyword search", "relevant_ids": ["c02"], "tags": ["bm25"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q03", "tenant_id": "tenant-alpha", "text": "HNSW approximate nearest neighbour embeddings", "relevant_ids": ["c03", "c15"], "tags": ["vector"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q04", "tenant_id": "tenant-alpha", "text": "tenant identifier retrieval isolation", "relevant_ids": ["c04"], "tags": ["security"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q05", "tenant_id": "tenant-alpha", "text": "OData filter injection escape tenant", "relevant_ids": ["c05"], "tags": ["security"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q06", "tenant_id": "tenant-alpha", "text": "Managed identity Entra ID authentication", "relevant_ids": ["c06"], "tags": ["auth"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q07", "tenant_id": "tenant-alpha", "text": "API keys local development fallback", "relevant_ids": ["c07"], "tags": ["auth"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q08", "tenant_id": "tenant-alpha", "text": "Free F0 zero pounds fifty megabytes", "relevant_ids": ["c08"], "tags": ["cost"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q09", "tenant_id": "tenant-alpha", "text": "semantic ranker Basic tier Free F0", "relevant_ids": ["c09"], "tags": ["cost"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q10", "tenant_id": "tenant-alpha", "text": "chunking splits documents passages embedding", "relevant_ids": ["c10"], "tags": ["rag"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q11", "tenant_id": "tenant-alpha", "text": "Recall at k relevant chunks", "relevant_ids": ["c11"], "tags": ["eval"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q12", "tenant_id": "tenant-alpha", "text": "mean reciprocal rank first relevant hit", "relevant_ids": ["c12"], "tags": ["eval"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q13", "tenant_id": "tenant-alpha", "text": "Qdrant payload filter tenant identifier", "relevant_ids": ["c13"], "tags": ["qdrant"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q14", "tenant_id": "tenant-alpha", "text": "Azure AI Search HTTPS REST hybrid", "relevant_ids": ["c14"], "tags": ["azure"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q15", "tenant_id": "tenant-alpha", "text": "offline eval gates recall baseline", "relevant_ids": ["c18", "c19"], "tags": ["eval"], "source": "synthetic", "licence": "CC0-1.0"}
+{"id": "q16", "tenant_id": "tenant-alpha", "text": "HTTPS remote endpoints localhost emulator", "relevant_ids": ["c20"], "tags": ["network"], "source": "synthetic", "licence": "CC0-1.0"}

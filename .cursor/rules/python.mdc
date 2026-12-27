@@ -1,0 +1,19 @@
+---
+description: Python engineering standards
+globs: "**/*.py"
+alwaysApply: false
+---
+
+# Python standards
+
+Canonical detail: `AGENTS.md`.
+
+- Target **Python 3.12+**. Type hints on public functions and methods. mypy strict.
+- Application code lives under `src/azure_ai_search_rag_adapter/`. Tests live under `tests/`. Offline evals live under `evals/`.
+- Load settings from `azure_ai_search_rag_adapter.settings` (fail closed).
+- Every `search` and `delete_documents` call requires a validated `tenant_id`. Build OData filters only through the escaping helpers; never interpolate raw user strings.
+- Prefer small, typed functions and explicit errors over hidden side effects.
+- Do not log secrets, tokens, raw credentials, or document PII. Audit hooks record query hash, latency, hit counts, and backend name.
+- Do not invent metrics or results in code, comments, or tests.
+- Before finishing: `make lint`, `make typecheck`, `make security`, and `make test` for the affected tests.
+- Do not mass-reformat unrelated files. Do not bump dependency versions unless the task asks for it.
